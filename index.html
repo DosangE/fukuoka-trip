@@ -1,0 +1,462 @@
+<!DOCTYPE html>
+<html lang="ko"><head>
+<meta name="robots" content="noindex,nofollow"><meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
+<title>후쿠오카 연말연시 · 12/31–1/2</title>
+<style>
+:root{color-scheme:light dark;
+--bg:light-dark(#faf8f5,#111113);--card:light-dark(#fff,#1c1c20);--alt:light-dark(#f1ede7,#18181b);
+--ink:light-dark(#1c1c1e,#ececee);--mute:light-dark(#62646b,#a2a5ad);--line:light-dark(#e4dfd8,#2d2d33);
+--or:#f08300;--or2:light-dark(#fff1df,#33240f);--red:light-dark(#c8102e,#ff6b7d);--blue:light-dark(#1f5fa8,#7fb2ff)}
+*{box-sizing:border-box;min-width:0}
+html{scroll-padding-top:64px;-webkit-text-size-adjust:100%}
+body{margin:0;background:var(--bg);color:var(--ink);font:16px/1.55 "Pretendard","Apple SD Gothic Neo","Malgun Gothic",system-ui,sans-serif;word-break:keep-all;overflow-wrap:anywhere;overflow-x:clip}
+a{color:var(--red)}a:hover{text-decoration-thickness:2px}
+.wrap{max-width:980px;margin:auto;padding:0 16px}
+section{padding:28px 0 8px}
+h1{font-size:clamp(26px,6vw,40px);line-height:1.15;margin:0 0 6px}
+h2{font-size:clamp(21px,4.5vw,26px);line-height:1.2;margin:0 0 4px;display:flex;align-items:baseline;gap:10px;flex-wrap:wrap}
+h2 small{font-size:15px;font-weight:500;color:var(--mute)}
+h3{font-size:16.5px;margin:0;line-height:1.35}
+p{margin:4px 0}.mute{color:var(--mute)}.sm{font-size:14px}
+/* 상단 */
+header{background:var(--or);color:#fff;padding:22px 0 18px}
+header .mute{color:#fff;opacity:.9}
+header a{color:#fff}
+nav{position:sticky;top:0;z-index:10;background:var(--card);border-bottom:1px solid var(--line);box-shadow:0 1px 6px #0001}
+nav .wrap{display:flex;gap:4px;overflow-x:auto;scrollbar-width:none;padding:0 8px}
+nav a{flex:none;padding:13px 11px;color:var(--ink);text-decoration:none;font-weight:600;font-size:15px;border-bottom:3px solid transparent}
+nav a.on{border-color:var(--or);color:var(--or)}
+/* 카드·요약 */
+.grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(220px,1fr));gap:10px;margin-top:12px}
+.card{background:var(--card);border:1px solid var(--line);border-radius:14px;padding:13px 15px}
+.card b.big{font-size:19px;display:block;margin:2px 0}
+.lbl{font-size:13px;font-weight:700;color:var(--mute);letter-spacing:.02em}
+.warn{background:var(--or2);border-color:#f0830055}
+.warn li{margin:3px 0}
+ul.tight{margin:6px 0 0;padding-left:20px}
+/* 공항선 */
+.line{display:flex;justify-content:space-between;position:relative;margin:18px 0 4px;padding:0 4px;overflow-x:auto}
+.line::before{content:"";position:absolute;left:18px;right:18px;top:9px;height:5px;background:var(--or);border-radius:3px}
+.line li{list-style:none;position:relative;text-align:center;flex:1 0 76px;padding-top:24px;font-size:13px}
+.line li::before{content:"";position:absolute;top:2px;left:50%;translate:-50%;width:19px;height:19px;border-radius:50%;background:var(--card);border:4px solid var(--or)}
+.line li.on::before{background:var(--or)}
+.line li b{display:block;font-size:13.5px}
+.line li .w{display:block;color:var(--red);font-weight:700;font-size:12.5px;min-height:2.6em;line-height:1.3;margin-top:2px}
+.line li:not(.on){opacity:.55}
+.seg{display:inline-flex;border:1px solid var(--line);border-radius:10px;overflow:hidden;background:var(--card)}
+.seg button{border:0;background:none;padding:8px 13px;font:inherit;font-size:14.5px;font-weight:600;color:var(--ink);cursor:pointer}
+.seg button[aria-pressed=true]{background:var(--or);color:#fff}
+/* 시간표 */
+.tl{list-style:none;margin:14px 0 0;padding:0;position:relative}
+.tl::before{content:"";position:absolute;left:61px;top:6px;bottom:6px;width:2px;background:var(--line)}
+.tl li{display:grid;grid-template-columns:50px 1fr;gap:0 24px;padding:7px 0;position:relative}
+.tl li::before{content:"";position:absolute;left:56px;top:15px;width:12px;height:12px;border-radius:50%;background:var(--card);border:3px solid var(--or)}
+.tl li.kr::before{border-color:var(--blue)}
+.tl .t{font-weight:700;font-variant-numeric:tabular-nums;padding-top:5px;text-align:right;font-size:15px}
+.tl .b{background:var(--card);border:1px solid var(--line);border-radius:12px;padding:10px 13px}
+.tl li.now .b{border:2px solid var(--or);box-shadow:0 0 0 4px #f0830022}
+.tl li.now::before{background:var(--or)}
+.tl .m{font-size:14.5px;color:var(--mute);margin-top:3px}
+.pb{margin-top:7px;font-size:14px;padding:6px 10px;border-radius:8px;background:var(--alt)}
+.pb::before{content:"막히면 → ";font-weight:800;color:var(--red)}
+.daysum{font-size:15px;margin:2px 0 0}
+.meals{display:flex;gap:6px;flex-wrap:wrap;margin-top:8px}
+.meals span{background:var(--card);border:1px solid var(--line);border-radius:99px;padding:3px 10px;font-size:13.5px}
+.nowbar{display:none;margin-top:10px;padding:9px 13px;border-radius:10px;background:var(--or);color:#fff;font-weight:700}
+/* 태그 */
+.tag{display:inline-block;font-size:12.5px;font-weight:700;line-height:1.2;padding:4px 7px;border-radius:6px;white-space:nowrap}
+.ok{background:#d6f2e1;color:#145233}.usu{background:#e9e7f7;color:#45367f}.no{background:#fbdada;color:#8c1c1c}
+.risk{background:#ffe8c7;color:#7a4b00}.unk{background:#ececee;color:#4a4a50}.star{background:var(--or);color:#fff}
+.legend{display:flex;gap:6px 12px;flex-wrap:wrap;font-size:13.5px;margin-top:8px;align-items:center}
+/* 먹거리 */
+.filters{position:sticky;top:47px;z-index:5;background:var(--bg);padding:10px 0 8px;border-bottom:1px solid var(--line);margin-top:8px}
+.chips{display:flex;gap:6px;overflow-x:auto;scrollbar-width:none;padding-bottom:2px}
+.chips button{flex:none;border:1px solid var(--line);background:var(--card);color:var(--ink);border-radius:99px;padding:7px 12px;font:inherit;font-size:14.5px;font-weight:600;cursor:pointer}
+.chips button[aria-pressed=true]{background:var(--ink);color:var(--bg);border-color:var(--ink)}
+.ctl{display:flex;gap:8px;flex-wrap:wrap;align-items:center;margin-top:8px;font-size:14.5px}
+select,.btn{font:inherit;font-size:14.5px;border:1px solid var(--line);background:var(--card);color:var(--ink);border-radius:9px;padding:7px 10px}
+.btn{cursor:pointer;font-weight:700}.btn.pri{background:var(--or);border-color:var(--or);color:#fff}
+label.ck{display:inline-flex;gap:6px;align-items:center;cursor:pointer}
+.shops{display:grid;grid-template-columns:repeat(auto-fill,minmax(280px,1fr));gap:10px;margin-top:12px}
+.shop{background:var(--card);border:1px solid var(--line);border-radius:14px;padding:12px 14px;display:flex;flex-direction:column;gap:5px}
+.shop.dim{opacity:.45}
+.shop.pick{border:2px solid var(--or)}
+.shop h3 a{color:var(--ink);text-decoration:none}.shop h3 a::after{content:" ↗";color:var(--mute);font-weight:400;font-size:13px}
+.shop .jp{font-size:12.5px;color:var(--mute)}
+.shop .days{display:grid;grid-template-columns:repeat(3,1fr);gap:4px;font-size:12px;text-align:center}
+.shop .days div{display:flex;flex-direction:column;gap:2px;align-items:center}
+.shop .days .tag{white-space:normal;width:100%}
+.shop .st{font-weight:800;font-size:14px}
+.st.open{color:#13804a}.st.maybe{color:#5b48b0}.st.closed{color:var(--red)}
+.gh{grid-column:1/-1;margin:14px 0 0;font-size:18px;display:flex;gap:8px;align-items:center}
+.empty{padding:20px;text-align:center;color:var(--mute)}
+/* 변수 대처 */
+input[type=search]{width:100%;font:inherit;font-size:16px;border:1px solid var(--line);background:var(--card);color:var(--ink);border-radius:10px;padding:10px 13px;margin-top:10px}
+details{background:var(--card);border:1px solid var(--line);border-radius:12px;margin-top:8px}
+details summary{cursor:pointer;padding:11px 14px;font-weight:700;list-style:none;display:flex;gap:8px;align-items:flex-start}
+details summary::-webkit-details-marker{display:none}
+details summary::before{content:"＋";color:var(--or);font-weight:900}
+details[open] summary::before{content:"－"}
+details .ans{padding:0 14px 12px 34px;font-size:15px}
+details .ans ol{margin:0;padding-left:18px}details .ans li{margin:3px 0}
+.pcat{margin:18px 0 0;font-size:15px;color:var(--mute);font-weight:800}
+/* 표 */
+.tw{overflow-x:auto;margin-top:10px;border:1px solid var(--line);border-radius:12px;background:var(--card)}
+table{border-collapse:collapse;width:100%;font-size:14.5px}
+th,td{padding:9px 11px;border-bottom:1px solid var(--line);text-align:left;vertical-align:top}
+th{background:var(--alt);font-size:13.5px;white-space:nowrap}
+tr:last-child td{border-bottom:0}
+/* 체크리스트 */
+.chk{list-style:none;padding:0;margin:10px 0 0}
+.chk li{display:flex;gap:10px;align-items:flex-start;padding:8px 12px;background:var(--card);border:1px solid var(--line);border-radius:10px;margin-top:6px}
+.chk input{width:20px;height:20px;margin-top:2px;accent-color:var(--or);flex:none}
+.chk li.done span{text-decoration:line-through;color:var(--mute)}
+.chk .when{font-size:12.5px;font-weight:700;color:var(--red);margin-right:4px}
+footer{padding:30px 0 50px;font-size:13.5px;color:var(--mute)}
+@media (max-width:560px){.tl::before{left:54px}.tl li{grid-template-columns:44px 1fr;gap:0 22px}.tl li::before{left:49px}.tl .t{font-size:14px;letter-spacing:-.02em}.grid{grid-template-columns:1fr 1fr}.grid .card b.big{font-size:17px}}
+@media (max-width:420px){.grid{grid-template-columns:1fr}.line li{flex:1 0 42px;font-size:11.5px}.line li b{font-size:12px}.line li .w{font-size:11.5px}}
+@media print{.shop,.tl li{break-inside:avoid}.gh{break-after:avoid}nav,.filters,.ctl,.nowbar{display:none!important}details{break-inside:avoid}details .ans{display:block}}
+</style><style>.gifts{font-size:15px;line-height:1.55;color:#21364b}.gifts .buy{background:#e6f4ef;padding:14px;border-radius:12px}.gifts .buy p{margin:6px 0 0;font-size:13px}.gifts .shelf{display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,320px),1fr));gap:10px}.gifts article{border:1px solid #d8e2e6;border-radius:12px;padding:15px;background:#fff;break-inside:avoid}.gifts a{color:#155579;text-decoration:underline}.gifts h3{font-size:18px;margin:20px 0 8px;break-after:avoid}.gifts .times{display:grid;grid-template-columns:repeat(3,1fr);margin:10px 0;gap:4px;text-align:center;font-size:14px}.gifts .times span{background:#eef3f7;padding:5px 0;border-radius:6px}.gifts small{display:block;font-size:13px;color:#4b6072}.gifts .times small{font-size:12px}.gifts .times span.off{background:#fff0ed;color:#943920}@media print{.gifts .shelf{display:block}.gifts article{margin:6px 0;padding:9px}.gifts .times{margin:4px 0}.gifts{font-size:13px}.gifts h2{break-after:avoid}}</style></head><body>
+
+<header><div class="wrap">
+ <h1>남자 둘의 후쿠오카 연말연시</h1>
+ <p>2026.12.31(목) – 2027.1.2(토) · 2박 3일 · 라멘·헬스·타워 점등·첫 일출</p>
+ <p class="mute sm">정리 기준 2026-12-28 · 미확인은 올해 연휴 공지 미확인 · 시간은 일본 시간(한국과 같음)</p>
+ <div class="nowbar" id="nowbar"></div>
+</div></header>
+
+<nav><div class="wrap" id="nav">
+ <a href="#sum">요약</a><a href="#dec31">12/31</a><a href="#jan1">1/1</a><a href="#jan2">1/2</a><a href="#food">먹거리</a><a href="#shopping">쇼핑</a><a href="#planb">변수 대처</a><a href="#gym">헬스</a><a href="#check">준비</a><a href="#call">연락처</a>
+</div></nav>
+
+<main class="wrap">
+
+<section id="sum">
+ <h2>한눈에</h2>
+ <div class="grid">
+  <div class="card"><div class="lbl">가는 날 12/31</div><b class="big">강변역 05:05 → T1 06:05 전후 → 09:05</b><p class="sm">공항버스 6705A(만석이면 05:30 · 카드 가능, 현금 불가) · 제주항공 7C1483 · 후쿠오카 10:30 도착 · <b>수속 마감 08:05</b></p></div>
+  <div class="card"><div class="lbl">오는 날 1/2</div><b class="big">17:20 → 인천 18:50</b><p class="sm">하카타역 13:40 출발 → 국제선 14:30 도착 목표 · T1에서 6705A(19:35·20:15·20:45) 또는 공항철도로 강변역</p></div>
+  <div class="card"><div class="lbl">숙소</div><b class="big">도진마치역 근처</b><p class="sm">공항선 도진마치역 근처 · 체크인 15–24시(셀프) · 체크아웃 11시 · </p></div>
+ </div>
+ <div class="card warn" style="margin-top:10px"><div class="lbl">아직 확인 안 된 것</div>
+  <ul class="tight">
+<li>1/1 18:00 토리쿠라 텐진 예약 권장 050-5448-5594</li>
+   <li><b>골드짐 비회원 접수 마감·실내화·수건 대여·카드·문신(15cm 넘으면 거절될 수 있음)</b> → <a href="tel:+81924777979">092-477-7979</a></li>
+   <li><b>귀국편 TW206 수속 마감 시각</b></li>
+   <li>21:00 돈키호테 나카스점 → 22:30 도진마치 숙소 → 23:30 도보 20~25분 → 00:00~00:30 후쿠오카 타워 야외 점등 → 01:00 숙소에서 로피아 초밥<br>06:35 숙소 출발 → 07:23 오호리 공원 첫 일출 → 08:00 숙소 복귀 후 취침</li>
+   <li>12/31 덴코섹카 전화 확인 092-409-3277</li>
+   <li><b>로피아 12/31 9:30–19:00</b>(<a href="https://lopia.jp/shops/hakatayodobashi">공식</a>) · 현금 준비 <a href="tel:+81924320298">092-432-0298</a></li>
+  </ul></div>
+<div class="card"><p>6705A 성인 18,000원. 확인된 할인 없음. 공항 출발 시 종이 승차권을 미리 준비하고 QR은 매표소에서 교환. 현금·교통카드로 직접 탑승 불가.</p><p>공항철도 일반열차 T1 → 홍대입구 교통카드 4,650원. 2호선 홍대입구 → 강변 구간 요금은 공식 미확인.</p><a href="https://www.klimousine.com">K리무진 공식 예매 안내 → kl.theloungemembers.com</a> · <a href="https://www.klimousine.com/bus/busfare.php">운임·승차권</a> · <a href="https://www.airportrailroad.com/train/normal/fare">공항철도 운임</a></div>
+ <h3 style="margin-top:22px">지하철 공항선 하나로 다녀요</h3>
+ <div style="margin-top:8px" class="seg" id="lineSeg"><button data-d="dec31">12/31</button><button data-d="jan1">1/1</button><button data-d="jan2">1/2</button></div>
+ <ul class="line" id="line"></ul>
+ <p class="sm mute">숙소 도진마치 → 텐진 3정거장 · 나카스카와바타 4정거장 · 하카타 약 11분(환승 없음) · <a href="map/">가게 지도 열기</a></p>
+</section>
+
+<section id="dec31"></section>
+<section id="jan1"></section>
+<section id="jan2"></section>
+
+<section class="gifts" id="shopping"><h2>쇼핑 후보 · 캐릭터와 생활용품</h2><div class="buy"><p>12/31 텐진 · 天神地下街 상점 10–17. 岩田屋·三越·ミーナ天神(LOFT·UNIQLO)·PARCO(8F 캐릭터 매장) 10–18. ONE FUKUOKA BLDG 蔦屋書店·警固神社는 12/31 미확인. 大名 빈티지 숍은 가게별 시간 상이(미확인). (현지 매체 fukuoka-leapup.jp/city/202612.93999, 12/21 기준)</p><p>1/1 라라포트 · 상점 10–19. νガンダム 실물대 입상 주간 쇼 10:00–18:00 매시 정각, 겨울 라이트업 17:00–21:00(1/1 변경 공지 없음). 1/1 행사 목록에 ひつじのショーン 미니 쇼와 ぬりぐるみ 워크숍이 있음. VS PARK(유료·선택)·장난감 박물관·점프숍(Jump Shop)의 1/1 행사 여부는 미확인. GUNDAM SIDE-F, 로프트(Loft), 무인양품(Muji), 유니클로(Uniqlo)도 후보. (건담 공식 공지 event/2718166·3702763, 라라포트 행사 목록)</p><p>캐널시티 · 1/1 17:30 분수 쇼 취소. 야간 상설 시간표(1/1 개별 회차 미확인) · 19:00 GUNDAM SCRAMBLE → 19:30 일루미네이션 → 20:00 아쿠아 파노라마 → 20:30 일루미네이션 → 21:00 GUNDAM SCRAMBLE → 21:30 일루미네이션. 신년 행사 巨大おみくじ 1/1–1/3, 新春福笑い 1/1–1/11(세부 내용 미확인). (canalcity.co.jp/event/detail/40) · 캐릭터 매장 どんぐり共和国·サンリオ, 무인양품, ラーメンスタジアム</p><p>1/2 하카타역 · AMU Plaza(아뮤플라자) 정상 영업. 포켓몬센터(마루이 2F), 닌텐도(아뮤 8F), 디즈니 스토어(아뮤 5F), Hands, 옥상 つばめの杜ひろば는 1/2 개별 운영 미확인. (JR 공식 cd=000904) · KITTE·마루이</p></div><div class="buy"><b>1/1 한 곳에서 보려면 라라포트 2층 로프트·유니클로 → 1층 무인양품. 17:15 출발 전 면세 대기가 길면 한 곳만 고르세요.</b><p>방문 시간은 추정이며 시간표에 추가되지 않습니다. 파르코는 올해 현지 보도 기준으로 공식 연휴 공지를 직접 확인하지 못했습니다. 15:40 하카타 복귀에 맞춰 고르세요. 건물 기준은 개별 매장과 다를 수 있습니다.</p></div><h3>텐진</h3><div class="shelf"><article><strong><a target="_blank" rel="noopener" href="https://chiikawa-info.jp/chiikawaland/fukuoka/">치이카와랜드 후쿠오카 파르코점</a></strong><small>후쿠오카 파르코 본관 8층 · 텐진 캐릭터파크</small><div class="times"><span class=""><small>12/31</small>10–18</span><span class="off"><small>1/1</small>휴무</span><span class=""><small>1/2</small>10–20</span></div><small><a target="_blank" rel="noopener" href="https://fukuoka-leapup.jp/city/202612.93999">올해 보도</a> · <a target="_blank" rel="noopener" href="https://chiifan.com/articles/126.html">입장 정보(비공식)</a></small><b>추정 · 12/31 13:20부터 · 15:40 하카타 복귀에 맞춰 선택</b><small>天神2-11-1 · 평소 10:00–20:30. 팬 사이트에 따르면 1/2~5 LINE 입장권 추첨은 12/20 마감. 공식 조건·잔여석 미확인. 1/2는 입장권 없이 방문하지 않는 편이 안전.</small></article><article><strong><a target="_blank" rel="noopener" href="https://www.kiddyland.co.jp/shoplist/rilakkumastore/fukuoka/">리락쿠마 스토어</a></strong><small>후쿠오카 파르코 본관 8층</small><div class="times"><span class=""><small>12/31</small>10–18</span><span class="off"><small>1/1</small>휴무</span><span class=""><small>1/2</small>10–20</span></div><small><a target="_blank" rel="noopener" href="https://fukuoka-leapup.jp/city/202612.93999">올해 보도</a></small><b>추정 · 12/31 13:20부터 · 15:40 하카타 복귀에 맞춰 선택</b><small>치이카와랜드와 같은 층. 인형·생활 잡화.</small></article><article><strong><a target="_blank" rel="noopener" href="https://www.animate.co.jp/shop/fukuokatenjin/">애니메이트 후쿠오카 ANNEX</a></strong><small>후쿠오카 파르코 본관 8층</small><div class="times"><span class=""><small>12/31</small>10–18</span><span class="off"><small>1/1</small>휴무</span><span class=""><small>1/2</small>10–20</span></div><small><a target="_blank" rel="noopener" href="https://fukuoka-leapup.jp/city/202612.93999">올해 보도</a></small><b>추정 · 12/31 13:20부터 · 15:40 하카타 복귀에 맞춰 선택</b><small>애니 굿즈 전문 별관. 라시크 본점과 구별.</small></article><article><strong><a target="_blank" rel="noopener" href="https://www.loft.co.jp/shop_list/detail.php?shop_id=29">텐진 로프트</a></strong><small>미나 텐진 4층</small><div class="times"><span class=""><small>12/31</small>10–18</span><span class="off"><small>1/1</small>휴무</span><span class=""><small>1/2</small>10–20</span></div><small>올해 매장</small><b>추정 · 12/31 13:20부터 · 15:40 하카타 복귀에 맞춰 선택</b><small>면세 가능</small></article><article><strong><a target="_blank" rel="noopener" href="https://map.uniqlo.com/jp/ja/detail/10101803">유니클로 텐진점</a></strong><small>미나 텐진 1·2층</small><div class="times"><span class=""><small>12/31</small>10–18</span><span class="off"><small>1/1</small>휴무</span><span class=""><small>1/2</small>10–20</span></div><small>올해 매장</small><b>추정 · 12/31 13:20부터 · 15:40 하카타 복귀에 맞춰 선택</b><small>면세 가능</small></article><article><strong><a target="_blank" rel="noopener" href="https://www.muji.com/jp/ja/shop/detail/046700">무인양품 텐진 쇼퍼즈</a></strong><small>텐진 쇼퍼즈 후쿠오카 2층</small><div class="times"><span class=""><small>12/31</small>미확인</span><span class=""><small>1/1</small>미확인</span><span class=""><small>1/2</small>미확인</span></div><small>올해 미확인</small><b>추정 · 12/31 텐진 방문 중 · 영업 확인 후 선택</b><small>면세 가능 · 평소 09–21.</small></article></div><h3>라라포트</h3><div class="shelf"><article><strong><a target="_blank" rel="noopener" href="https://mitsui-shopping-park.com/lalaport/fukuoka/shopguide/2098727.html">점프샵 라라포트점</a></strong><small>라라포트 후쿠오카 몰동 3층</small><div class="times"><span class=""><small>12/31</small>10–18</span><span class=""><small>1/1</small>10–19</span><span class=""><small>1/2</small>10–21</span></div><small><a target="_blank" rel="noopener" href="https://mitsui-shopping-park.com/lalaport/fukuoka/info/3704341.html">올해 건물</a></small><b>추정 · 1/1 15:20 · 점심 직후</b><small>점프 원작 굿즈.</small></article><article><strong><a target="_blank" rel="noopener" href="https://www.gundam-side-f.net/news/56.html">건담 SIDE-F</a></strong><small>라라포트 후쿠오카 몰동 4층</small><div class="times"><span class=""><small>12/31</small>10–18</span><span class=""><small>1/1</small>10–19</span><span class=""><small>1/2</small>10–21</span></div><small>올해 매장</small><b>추정 · 1/1 16:05 · 입장 대기 확인</b><small>1/1 오전 복주머니 추첨과 일반 입장은 별개. 시간대별 정리권 확인.</small></article><article><strong><a target="_blank" rel="noopener" href="https://www.loft.co.jp/shop_list/detail.php?shop_id=543">라라포트 후쿠오카 로프트</a></strong><small>라라포트 후쿠오카 몰동 2층</small><div class="times"><span class=""><small>12/31</small>10–18</span><span class=""><small>1/1</small>10–19</span><span class=""><small>1/2</small>10–21</span></div><small><a target="_blank" rel="noopener" href="https://mitsui-shopping-park.com/lalaport/fukuoka/info/3704341.html">올해 건물</a> · <a target="_blank" rel="noopener" href="https://mitsui-shopping-park.com/lalaport/fukuoka/info/2528303.html">면세 안내</a></small><b>추정 · 1/1 16:25 · 문구·잡화</b><small>면세 가능 · 공용 카운터</small></article><article><strong><a target="_blank" rel="noopener" href="https://map.uniqlo.com/jp/ja/detail/10101742">유니클로 라라포트점</a></strong><small>라라포트 후쿠오카 몰동 2층</small><div class="times"><span class=""><small>12/31</small>10–18</span><span class=""><small>1/1</small>10–19</span><span class=""><small>1/2</small>10–21</span></div><small><a target="_blank" rel="noopener" href="https://mitsui-shopping-park.com/lalaport/fukuoka/info/3704341.html">올해 건물</a></small><b>추정 · 1/1 16:40 · 로프트와 같은 층</b><small>면세 가능 · 매장 처리</small></article><article><strong><a target="_blank" rel="noopener" href="https://www.muji.com/jp/ja/shop/detail/046679">무인양품 라라포트점</a></strong><small>라라포트 후쿠오카 몰동 1층</small><div class="times"><span class=""><small>12/31</small>10–18</span><span class=""><small>1/1</small>10–19</span><span class=""><small>1/2</small>10–21</span></div><small><a target="_blank" rel="noopener" href="https://mitsui-shopping-park.com/lalaport/fukuoka/info/3704341.html">올해 건물</a> · <a target="_blank" rel="noopener" href="https://mitsui-shopping-park.com/lalaport/fukuoka/info/2528303.html">면세 안내</a></small><b>추정 · 1/1 16:55 · 출발 전 대기 시간 주의</b><small>면세 가능 · 공용 카운터</small></article></div><h3>캐널시티</h3><div class="shelf"><article><strong><a target="_blank" rel="noopener" href="https://canalcity.co.jp/shop/detail/opa-0015?tenant_cd=opa-0015">동구리 공화국 · 지브리</a></strong><small>캐널시티 센터워크 B1</small><div class="times"><span class=""><small>12/31</small>10–19</span><span class=""><small>1/1</small>10–21</span><span class=""><small>1/2</small>10–21</span></div><small><a target="_blank" rel="noopener" href="https://canalcity.co.jp/information/detail/66">올해 건물</a></small><b>추정 · 1/1 19:45경 · 캐널시티 선택 시</b><small>토토로 등 지브리 소품. 면세 가능 · PIE VAT</small></article><article><strong><a target="_blank" rel="noopener" href="https://canalcity.co.jp/shop/detail/opa-0028?tenant_cd=opa-0028">산리오 갤러리</a></strong><small>캐널시티 센터워크 B1</small><div class="times"><span class=""><small>12/31</small>10–19</span><span class=""><small>1/1</small>10–21</span><span class=""><small>1/2</small>10–21</span></div><small><a target="_blank" rel="noopener" href="https://canalcity.co.jp/information/detail/66">올해 건물</a></small><b>추정 · 1/1 19:45 · 동구리와 같은 층</b><small>캐릭터 한정 잡화. 면세 가능 · PIE VAT</small></article><article><strong><a target="_blank" rel="noopener" href="https://canalcity.co.jp/shop/detail/12530101?tenant_id=12530101">무인양품 캐널시티점</a></strong><small>캐널시티 노스빌딩 3·4층</small><div class="times"><span class=""><small>12/31</small>10–19</span><span class=""><small>1/1</small>10–21</span><span class=""><small>1/2</small>10–21</span></div><small><a target="_blank" rel="noopener" href="https://canalcity.co.jp/information/detail/66">올해 건물</a></small><b>추정 · 1/1 20:00 · 이치란 이동 전</b><small>면세 가능 · PIE VAT · 12/31 저녁 식사 시작 시 폐점.</small></article></div><h3>하카타역</h3><div class="shelf"><article><strong><a target="_blank" rel="noopener" href="https://shop.pokemon.co.jp/ja/shop/pokemoncenter-fukuoka/">포켓몬센터 후쿠오카</a></strong><small>하카타 마루이 2층</small><div class="times"><span class=""><small>12/31</small>10–18:30</span><span class="off"><small>1/1</small>휴무</span><span class=""><small>1/2</small>10–18:30</span></div><small><a target="_blank" rel="noopener" href="https://www.0101.co.jp/announce/?v=26w">올해 건물</a></small><b>추정 · 1/2 11:45 · 기존 일정</b><small>1/2 매장 영업·정리권 여부 미확인. 줄이 길면 생략.</small></article><article><strong><a target="_blank" rel="noopener" href="https://www.nintendo.com/jp/officialstore/">닌텐도 후쿠오카</a></strong><small>아뮤플라자 하카타 8층</small><div class="times"><span class=""><small>12/31</small>10–18</span><span class="off"><small>1/1</small>휴무</span><span class=""><small>1/2</small>10–20</span></div><small><a target="_blank" rel="noopener" href="https://www.jrhakatacity.com/newsevent/detail/?cd=000904">올해 건물</a></small><b>추정 · 1/2 12:20 · 기존 선택 일정</b><small>1/2 매장 영업 미확인. 정리권 배포 시 개점 후 8층 매장 앞에서 확인.</small></article><article><strong><a target="_blank" rel="noopener" href="https://www.jrhakatacity.com/floor/detail/index_cd-000117.html">디즈니 스토어</a></strong><small>아뮤플라자 하카타 5층</small><div class="times"><span class=""><small>12/31</small>10–18</span><span class="off"><small>1/1</small>휴무</span><span class=""><small>1/2</small>10–20</span></div><small><a target="_blank" rel="noopener" href="https://www.jrhakatacity.com/newsevent/detail/?cd=000904">올해 건물</a></small><b>추정 · 1/2 12:20 · 닌텐도 대신</b><small>1/2 매장 영업 미확인. 디즈니 캐릭터 소품. 면세 카운터 대상.</small></article><article><strong><a target="_blank" rel="noopener" href="https://www.muji.com/jp/ja/shop/detail/045280">무인양품 아뮤플라자 하카타</a></strong><small>아뮤플라자 하카타 6층</small><div class="times"><span class=""><small>12/31</small>10–18</span><span class="off"><small>1/1</small>휴무</span><span class=""><small>1/2</small>10–20</span></div><small><a target="_blank" rel="noopener" href="https://www.jrhakatacity.com/newsevent/detail/?cd=000904">올해 건물</a></small><b>추정 · 1/2 12:20 · 닌텐도 대신</b><small>면세 가능</small></article><article><strong><a target="_blank" rel="noopener" href="https://www.jrhakatacity.com/floor/detail/?cd=000295">유니클로 아뮤에스트 하카타</a></strong><small>아뮤에스트 1층</small><div class="times"><span class=""><small>12/31</small>10–18</span><span class="off"><small>1/1</small>휴무</span><span class=""><small>1/2</small>09:30–20</span></div><small><a target="_blank" rel="noopener" href="https://www.jrhakatacity.com/newsevent/detail/?cd=000904">올해 점포별 공지</a></small><b>추정 · 1/2 10:50 · 짐 보관 후 여유가 있으면</b><small>면세 가능 · 지쿠시구치 쪽 소형점.</small></article></div></section>
+<section id="food">
+ <h2>먹거리 <small>장르별 · 날짜·시간 고르면 문 연 곳만</small></h2>
+ <div class="legend"><span class="tag star">★ 일정</span><span class="tag ok">올해 공지 확인</span><span class="tag usu">평소·작년 정보</span><span class="tag risk">불확실</span><span class="tag no">휴무</span></div>
+ <div class="filters">
+  <div class="chips" id="gchips"></div>
+  <div class="ctl">
+   <select id="fday" aria-label="날짜"><option value="dec31">12/31 (목)</option><option value="jan1">1/1 (금)</option><option value="jan2">1/2 (토)</option></select>
+   <select id="fhour" aria-label="시간"><option value="">시간 전체</option></select>
+   <button class="btn pri" id="fnow">지금 일본 시간</button>
+   <label class="ck"><input type="checkbox" id="fopen"> 문 연 곳만</label>
+  </div>
+ </div>
+<div style="overflow:auto"><table style="width:100%;font-size:14px;text-align:left;line-height:1.6"><caption style="font-weight:700;text-align:left;padding:10px 0">12/31 점심 · 신신 줄이 길면 핫콘 → 잇코샤</caption><thead><tr><th>순서</th><th>가게 · 위치</th><th>영업</th></tr></thead><tbody><tr><td>★</td><td><a target="_blank" rel="noopener" href="https://www.google.com/maps/search/?api=1&amp;query=%E5%8D%9A%E5%A4%9A%E3%82%89%E3%83%BC%E3%82%81%E3%82%93%20ShinShin%20%E5%8D%9A%E5%A4%9A%E3%83%87%E3%82%A4%E3%83%88%E3%82%B9%E5%BA%97">신신 데이토스점</a><br>데이토스 2층</td><td>10:00–21:00</td></tr><tr><td>2</td><td><a target="_blank" rel="noopener" href="https://www.google.com/maps/search/?api=1&amp;query=%E3%83%A9%E3%83%BC%E3%83%A1%E3%83%B3%E5%8D%9A%E9%AD%82%20%E5%8D%9A%E5%A4%9A%E9%A7%85%E5%9C%B0%E4%B8%8B%E8%A1%97">핫콘 하카타역 지하가점</a><br>지하상가 C21</td><td>10–20</td></tr><tr><td>3</td><td><a target="_blank" rel="noopener" href="https://www.google.com/maps/search/?api=1&amp;query=%E5%8D%9A%E5%A4%9A%E4%B8%80%E5%B9%B8%E8%88%8E%20%E5%8D%9A%E5%A4%9A%E3%83%87%E3%82%A4%E3%83%88%E3%82%B9%E5%BA%97">잇코샤 데이토스점</a><br>데이토스 2층</td><td>올해 공지 미확인</td></tr></tbody></table></div>
+ <div class="shops" id="shops"></div>
+ <p class="sm mute" style="margin-top:10px">가게 이름을 누르면 구글 지도가 열려요. 연말연시 할증: 토리덴 10%, 하나미도리 10%, 야마토 15%. 1/1은 쉬는 곳이 많아요(핫콘, 한큐, 로피아, KITTE, 토리키조쿠, 하나미도리 전 지점, 오오야마 본점).</p>
+</section>
+
+<section id="planb">
+ <h2>변수 대처 <small>이럴 땐 이렇게</small></h2>
+ <input type="search" id="pq" placeholder="검색: 버스, 지연, 예약, 헬스, 비, 막차 …">
+ <div id="pbs"></div>
+</section>
+
+<section id="gym">
+ <h2>헬스 <small>한국과 다른 점</small></h2>
+ <div class="grid">
+  <div class="card"><div class="lbl">1/1 헬스장</div><b class="big">골드짐 커머셜몰 하카타</b>
+   <p class="sm">✅ 1/1 <b>12:00–18:00</b> 특별 영업 · 비회원 <b>1인 3,000엔</b> · 외국인은 <b>여권 원본</b>(복사함)<br>하카타 버스터미널 → 니시테쓰 40·44·45번 등 → 도코지키타구치 걸어서 2분, 또는 택시<br>⚠ 같은 날 <b>리버레인점은 휴관</b> · 12/31은 이 지점 휴관</p></div>
+  <div class="card"><div class="lbl">예비 헬스장</div><b class="big">JOYFIT24 하카타역 미나미</b>
+   <p class="sm">연중 24시간 · 연휴 시간권 30분 550엔 · 60분 1,100엔 · 90~210분 1,650엔 · 하카타역 걸어서 약 11분<br>앱 등록 방식이라 한국 번호·해외 카드 가능 여부 미확인</p></div>
+ </div>
+ <div class="tw"><table>
+  <tr><th>헬스장</th><th>일본</th><th>한국과 비교</th></tr>
+  <tr><td><b>신발</b></td><td>바깥 신발 금지. 깨끗한 실내 운동화로 갈아 신음</td><td>한국보다 엄격. 신고 온 신발 그대로면 제지당함</td></tr>
+  <tr><td><b>운동복·수건</b></td><td>기본 제공 없음, 대여는 유료</td><td>한국은 회비 포함이 흔함 → <b>직접 챙기기</b></td></tr>
+  <tr><td><b>신분증</b></td><td>비회원은 필수, 외국인은 여권 원본</td><td>한국 일일권은 이름·번호만 적는 곳이 많음</td></tr>
+  <tr><td><b>문신</b></td><td>골드짐은 원칙 금지. 15cm 이하를 완전히 가리면 된다는 회칙도 있지만 비회원 안내는 다를 수 있음</td><td>래시가드·토시로 가리고 미리 전화 확인</td></tr>
+  <tr><td><b>결제</b></td><td>비회원·대여는 발권기 현금만 받는 경우 있음</td><td>현금 4,000~5,000엔 준비</td></tr>
+  <tr><td><b>탈의실</b></td><td>탈의실·샤워실에선 휴대폰 사용 금지</td><td>한국보다 엄격</td></tr>
+  <tr><td><b>그 밖</b></td><td>뚜껑 있는 물병, 초크 금지인 곳이 많음</td><td>물병 챙기기</td></tr>
+  <tr><td><b>촬영</b></td><td>금지이거나 남이 찍히면 안 되는 곳이 많음</td><td>거울 셀카·운동 영상은 직원에게 먼저 묻기</td></tr>
+  <tr><td><b>소음</b></td><td>덤벨 떨어뜨리기, 큰 기합 소리는 눈치 받음</td><td>한국보다 조용한 분위기</td></tr>
+  <tr><td><b>기구</b></td><td>쓰고 나면 비치된 스프레이로 닦기, 오래 붙잡지 않기</td><td>비슷하지만 더 철저히 지킴</td></tr>
+ </table></div>
+ <p class="sm" style="margin-top:8px"><b>골드짐 전화 문구</b> <span class="mute">1月1日にビジターで2名利用したいです。外国人でパスポートがあります。最終受付は何時ですか？ シューズとタオルのレンタルはありますか？ カードは使えますか？</span></p>
+</section>
+
+<section id="check">
+ <h2>준비 <small>체크하면 이 기기에 저장돼요</small></h2>
+ <ul class="chk" id="chk"></ul>
+</section>
+
+<section id="call">
+ <h2>연락처</h2>
+ <div class="tw"><table>
+  <tr><th>곳</th><th>전화</th><th>용도</th></tr>
+<tr><td>토리쿠라 텐진</td><td><a href="tel:+815054485594">050-5448-5594</a></td><td>1/1 저녁 예약</td></tr>
+  <tr><td>골드짐 커머셜몰 하카타</td><td><a href="tel:+81924777979">092-477-7979</a></td><td>1/1 비회원 접수</td></tr>
+  <tr><td>JOYFIT24 하카타역 미나미</td><td><a href="tel:+81922924518">092-292-4518</a></td><td>예비 헬스장</td></tr>
+  <tr><td>토리덴 하카타 본점</td><td><a href="https://www.tablecheck.com/ja/shops/toriden-hakata/reserve">TableCheck 예약</a></td><td>일정 외 · 24시간 전부터 취소 수수료 100%</td></tr>
+  <tr><td>K리무진 (6705A)</td><td><a href="tel:0226670386">02-2667-0386</a></td><td>12/31 05:05 시간 확인</td></tr>
+  <tr><td>주후쿠오카 대한민국 총영사관</td><td><a href="tel:+81927710461">092-771-0461</a></td><td>여권 분실 등</td></tr>
+  <tr><td>경찰 / 구급·소방</td><td><a href="tel:110">110</a> / <a href="tel:119">119</a></td><td>일본 긴급 번호</td></tr>
+ </table></div>
+</section>
+
+</main>
+<footer class="wrap">
+ 출처: 골드짐 하카타 특별 영업 공지(2026-12-03) · 6705A 시간표(2026-12-03 기준 정리본, 공식 사이트로 재확인 권장) · 캐널시티·토리덴·오오야마·핫콘·한큐 등 각 가게 연말 공지. 자세한 출처는 같은 폴더의 md 파일(01~07)에 있어요.<br>
+ ✅ 올해 공지로 확인 · △ 평소·작년 정보라 확인 필요 · ❌ 휴무
+</footer>
+
+<script>
+(()=>{
+const $=s=>document.querySelector(s), esc=s=>String(s).replace(/[&<>"]/g,c=>({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;'}[c]));
+const DAYS={dec31:"12/31 (목)",jan1:"1/1 (금)",jan2:"1/2 (토)"};
+
+/* ---------- 지금(일본 시간) ---------- */
+function jstNow(food=false){const d=new Date(Date.now()+9*36e5);let y=d.getUTCFullYear(),m=d.getUTCMonth()+1,dd=d.getUTCDate(),h=d.getUTCHours()+d.getUTCMinutes()/60;
+ // 영업 검색만 새벽 5시 전을 전날 밤으로 계산 (예: 1/1 01:00 → 12/31의 25시)
+ if(food&&h<5){const p=new Date(Date.UTC(y,m-1,dd)-864e5);y=p.getUTCFullYear();m=p.getUTCMonth()+1;dd=p.getUTCDate();h+=24}
+ const key=y===2026&&m===12&&dd===31?"dec31":y===2027&&m===1&&dd===1?"jan1":y===2027&&m===1&&dd===2?"jan2":null;
+ return {key,h};}
+
+/* ---------- 공항선 ---------- */
+const ST=[["후쿠오카공항",{dec31:"도착",jan2:"출국"}],["하카타",{dec31:"라멘·로피아",jan1:"골드짐(버스)",jan2:"점심 미정·명란"}],["기온",{}],["나카스카와바타",{dec31:"캐널시티 오코노미야키·돈키호테",jan1:"캐널시티·이치란"}],["텐진",{dec31:"쇼핑",jan1:"토리쿠라"}],["아카사카",{}],["오호리코엔",{jan1:"첫 일출"}],["도진마치",{dec31:"체크인",jan1:"숙소",jan2:"체크아웃"}]];
+function line(d){$('#line').innerHTML=ST.map(s=>`<li class="${s[1][d]?'on':''}"><b>${s[0]}</b><span class="w">${s[1][d]||''}</span></li>`).join('');
+ document.querySelectorAll('#lineSeg button').forEach(b=>b.setAttribute('aria-pressed',b.dataset.d===d));}
+document.querySelectorAll('#lineSeg button').forEach(b=>b.onclick=()=>line(b.dataset.d));
+
+/* ---------- 시간표 ---------- */
+// [시각, 제목, 메모, 막히면, 한국구간?]
+const TL={"dec31":{"t":"텐진 → 로피아 → 돈키호테 → 타워","meals":["신신 라멘","덴코섹카 오코노미야키"],"s":[["05:05","강변역 공항버스 6705A","만석이면 05:30. 성인 18,000원, 카드 결제(현금 불가)","",1],["06:05","인천 T1 → 제주항공 수속","수속 마감 08:05. 모바일 체크인 12/30 09:05부터","",1],["09:05","7C1483 인천 → 후쿠오카 10:30","",""],["11:40","하카타역 → 코인로커에 큰 짐","",""],["12:00","점심 신신 데이토스점","12/31 10–21 (공식 시간표). 줄이 길면 핫콘","12:45까지 못 앉으면 핫콘 → 잇코샤"],["13:20","텐진 둘러보기","지하철 약 6분(추정) · 天神地下街 상점 10–17. 岩田屋·三越·ミーナ天神(LOFT·UNIQLO)·PARCO(8F 캐릭터 매장) 10–18. ONE FUKUOKA BLDG 蔦屋書店·警固神社는 12/31 미확인. 大名 빈티지 숍은 가게별 시간 상이(미확인). (현지 보도 12/21 기준)",""],["15:40","하카타역 복귀","",""],["16:00","로피아 요도바시 초밥(9:30–19)","로피아 현금 · 로피아 16:20 목표",""],["17:30","도진마치 체크인","초밥 냉장",""],["19:00","저녁 덴코섹카 캐널시티점","건물 공지 11–21. 092-409-3277","만석이면 같은 건물 OKOMUSU Paris"],["21:00","돈키호테 나카스점 (ドン・キホーテ中洲店)","평소 24시간",""],["22:30","도진마치 숙소 복귀·휴식","방한 준비",""],["23:30","후쿠오카 타워","도보 약 20~25분",""]]},"jan1":{"t":"첫 일출 → 골드짐 → 라라포트 → 텐진 → 나카스","meals":["치세이 돈카츠","토리쿠라 야키토리","이치란 야식"],"s":[["00:00","타워 신년 점등","00:00~00:30",""],["01:00","초밥 야식, 취침","",""],["06:35","오호리 공원으로","07:23 첫 일출",""],["07:23","오호리 공원 첫 일출","",""],["08:00","숙소 복귀 후 취침","11:00까지",""],["12:00","숙소 출발 → 하카타역 → 버스 40·44·45번","여권, 실내화, 운동복, 수건 2장",""],["12:55","골드짐 커머셜몰 하카타 (~14:25)","1/1 12–18, 비회원 3,000엔. 샤워 있음",""],["14:45","점심 돈카츠 치세이 (라라포트 3층)","음식점 11–20, 매장 개별 공지 미확인","휴무 시 라라포트 푸드코트"],["15:20","라라포트 둘러보기 (15:20–17:15)","상점 10–19. νガンダム 실물대 입상 주간 쇼 10:00–18:00 매시 정각, 겨울 라이트업 17:00–21:00(1/1 변경 공지 없음). 1/1 행사 목록에 ひつじのショーン 미니 쇼와 ぬりぐるみ 워크숍이 있음. VS PARK(유료·선택)·장난감 박물관·점프숍(Jump Shop)의 1/1 행사 여부는 미확인. GUNDAM SIDE-F, 로프트(Loft), 무인양품(Muji), 유니클로(Uniqlo)도 후보.",""],["17:15","텐진으로 이동","게고 신사 선택(1/1 운영 미확인)",""],["18:00","저녁 토리쿠라 텐진 (博多とりくら 天神本店)","1/1 11:30부터. 예약 권장 050-5448-5594","토리쿠라 만석이면 욧테바 텐진 니시도리점(1/1 17시부터) 또는 교자의 캇짱 텐진점(14시부터)."],["19:45","캐널시티 (19:45경 · 선택)","상점 10–21 · 1/1 17:30 분수 쇼 취소. 야간 상설 시간표(1/1 개별 회차 미확인) · 19:00 GUNDAM SCRAMBLE → 19:30 일루미네이션 → 20:00 아쿠아 파노라마 → 20:30 일루미네이션 → 21:00 GUNDAM SCRAMBLE → 21:30 일루미네이션. 신년 행사 巨大おみくじ 1/1–1/3, 新春福笑い 1/1–1/11(세부 내용 미확인).",""],["21:00","이치란 총본점 (21:00부터 대기 따라 조정)","대기 줄에 따라 유동적. 원격 대기 없음. 23:00에도 줄이 길면 하카타야 가와바타점 또는 생략",""],["23:50","지하철 탑승 (23:50까지)","공휴일 막차 00:10(Yahoo 시간표, 현장 확인)",""]]},"jan2":{"t":"하카타역 → 공항","meals":["11:00 점심 미정","11:45까지 식사"],"s":[["09:30","숙소에서 아침","",""],["10:30","체크아웃","",""],["10:35","하카타역 · 짐 보관","",""],["11:00","점심 (미정)","후보: 신신 · 핫콘 · 자이톤 · 다루마 · 이나바 우동 · 후키야 · 토리키조쿠 · 키와미야 등. 11:45까지 마치기",""],["11:45","포켓몬센터 (하카타 마루이 2층)","마루이 18:30 폐점 · 포켓몬센터 1/2 영업 미확인",""],["12:20","닌텐도 (아뮤플라자 8층, 선택)","AMU Plaza(아뮤플라자) 정상 영업. 포켓몬센터(마루이 2F), 닌텐도(아뮤 8F), 디즈니 스토어(아뮤 5F), Hands, 옥상 つばめの杜ひろば는 1/2 개별 운영 미확인. (JR 공식 cd=000904)",""],["12:40","한큐 명란 · 짐 회수","10–18",""],["13:40","공항으로","","도로가 막히면 지하철과 무료 연결버스"],["14:30","국제선 터미널","",""],["17:20","후쿠오카 → 인천 T1 18:50","TW206",""],["19:30","인천 T1 → 강변역","T1 1층 4번 · 19:35 · 20:15 · 20:45 · 21:20 … 막차 23:15. 6705A 성인 18,000원. 확인된 할인 없음. 공항 출발 시 종이 승차권을 미리 준비하고 QR은 매표소에서 교환. 현금·교통카드로 직접 탑승 불가.","공항철도 일반열차 T1 → 홍대입구 교통카드 4,650원. 2호선 홍대입구 → 강변 구간 요금은 공식 미확인.",1]]}};
+const toH=(t,prev)=>{let [a,b]=t.split(':').map(Number),h=a+b/60;if(prev!=null&&h<prev-6)h+=24;return h};
+for(const d in TL){const D=TL[d];let prev=null;
+ D.s.forEach(s=>{s.h=toH(s[0],prev);prev=s.h});
+ $('#'+d).innerHTML=`<h2>${DAYS[d]} <small>${D.t}</small></h2><div class="meals">${D.meals.map(m=>`<span>${m}</span>`).join('')}</div>
+ <ol class="tl">${D.s.map((s,i)=>`<li class="${s[4]?'kr':''}" data-i="${i}"><div class="t">${s[0]}</div><div class="b"><h3>${s[1]}</h3>${s[2]?`<div class="m">${s[2]}</div>`:''}${s[3]?`<div class="pb">${s[3]}</div>`:''}</div></li>`).join('')}</ol>`;}
+
+/* ---------- 가게 데이터 ---------- */
+// 날짜별 [상태, 표시, [[열림,닫힘],...]]  상태: ok 확인 / usu 평소·작년 / risk 불확실 / no 휴무
+const G={sushi:"🍣 초밥",snack:"🍚 규동·간식",ramen:"🍜 라멘",motsu:"🫕 모쓰나베",mizu:"🍲 미즈타키",yaki:"🍢 야키토리·이자카야",okono:"🥞 오코노미야키",burger:"🥩 햄버그",udon:"🥢 우동",katsu:"🍛 돈카츠·카레",shop:"🛒 장보기·기념품",etc:"헬스·볼거리"};
+const N=["no","휴무"], A24=["usu","24시간",[[0,29]]], O24=["ok","24시간",[[0,29]]];
+const S=[
+{"g":"ramen","n":"잇소 하카타역 동쪽 본점","jp":"博多一双 博多駅東本店","loc":"하카타역 동쪽","d":{"dec31":["risk","휴무 가능성 높음"],"jan1":["risk","미확인"],"jan2":["risk","미확인"]},"m":"휴무 가능성 높음 · 과거 12/30~1/2 휴무, 올해 공지 미확인. 12/31 점심 후보에서 제외."},
+{"g":"ramen","n":"신신 데이토스점","jp":"博多らーめん ShinShin 博多デイトス店","loc":"데이토스 2층","d":{"dec31":["ok","10:00–21:00",[[10,21]]],"jan1":["ok","10:00–18:00",[[10,18]]],"jan2":["ok","10:00–23:00",[[10,23]]]},"m":"하카타역 데이토스 2층 · 12/31 10:00–21:00. 줄이 길거나 12:45까지 못 앉으면 핫콘(博魂, 지하상가 C21) → 잇코샤(데이토스 2층, 영업 미확인)","star":{"dec31":"12:00 점심"}},
+{g:"ramen",n:"나가하마 넘버원 데이토스점",jp:"長浜ナンバーワン 博多デイトス",loc:"데이토스 2층",d:{dec31:["ok","건물 11–18",[[11,18]]],jan1:["ok","건물 11–18",[[11,18]]],jan2:["ok","통상"]},m:"1/2 돈코츠 대안"},
+{g:"ramen",n:"간소 하카타 다루마 데이토스점",jp:"元祖博多だるま 博多デイトス",loc:"데이토스 2층",d:{dec31:["risk","재개업 확인"],jan1:["risk","재개업 확인"],jan2:["risk","재개업 확인"]},m:"1/2 돈코츠 대안 · 12/18 재개업 예정"},
+{g:"katsu",n:"돈카츠 치세이 라라포트점",jp:"とんかつ知青 ららぽーと福岡",loc:"라라포트 3층",d:{dec31:["ok","시설 11–18",[[11,18]]],jan1:["ok","시설 11–20",[[11,20]]],jan2:["ok","통상"]},star:{jan1:"14:45 점심"},m:"개별 영업 미확인"},
+{g:"ramen",n:"라멘 핫콘 하카타역 지하가점",jp:"ラーメン博魂 博多駅地下街",loc:"하카타역 지하가",d:{dec31:["ok","10–20",[[10,20]]],jan1:N,jan2:["ok","10–21",[[10,21]]]},m:"점심 대안 1 · 博魂(はっこん). 예약 없이 줄 서는 집."},
+{"g":"ramen","n":"잇코샤 데이토스점","jp":"博多一幸舎 博多デイトス店","loc":"데이토스 2층","d":{"dec31":["risk","올해 공지 미확인"],"jan1":["risk","미확인"],"jan2":["ok","멘카이도 통상"]},"m":"1/2 점심 후보 · 거품 돈코츠. 092-475-8510"},
+{g:"ramen",n:"하카타 멘카이도",jp:"博多めん街道 博多デイトス",loc:"하카타역 데이토스 2층",d:{dec31:["ok","11–18",[[11,18]]],jan1:["ok","11–18",[[11,18]]],jan2:["ok","통상"]},m:"라멘 가게 10여 곳. JR하카타시티 12/21 공지로 1/2 통상 영업. 카네토라(츠케멘)는 1시간 넘는 대기 후기"},
+{g:"ramen",n:"츠키야 하카타 멘카이도",jp:"博多醤油ラーメン 月や 博多デイトス",loc:"데이토스 2층",d:{dec31:["ok","건물 11–18",[[11,18]]],jan1:["ok","건물 11–18",[[11,18]]],jan2:["ok","11–23",[[11,23]]]},m:"닭 육수 간장 라멘 → 12/31 돈코츠와 다른 맛. 38석, 줄이 짧은 편이라는 후기. 1,000엔~"},
+{g:"ramen",n:"나오토 하카타 멘카이도",jp:"博多非豚骨 なお人 博多デイトス",loc:"데이토스 2층",d:{dec31:["ok","건물 11–18",[[11,18]]],jan1:["ok","건물 11–18",[[11,18]]],jan2:["ok","통상"]},m:"돈코츠 아닌 맑은 국물. 츠키야 줄이 길 때 같은 층 대안"},
+{g:"ramen",n:"자이톤 버스터미널",jp:"ざいとん 博多バスターミナル",loc:"버스터미널 1층",d:{dec31:["usu","미확인"],jan1:["usu","미확인"],jan2:["ok","11–15 · 17–22",[[11,15],[17,22]]]},m:"2026-11 개점 토종닭 쇼유 라멘 1,100엔. 키와미야 바로 옆"},
+{g:"ramen",n:"캐널시티 라멘 스타디움",jp:"キャナルシティ博多 ラーメンスタジアム",loc:"캐널시티 5층",d:{dec31:["ok","~21",[[11,21]]],jan1:["ok","11–22",[[11,22]]],jan2:["ok","11–22",[[11,22]]]},m:"전국 라멘 모음. 1/1 돌아다니며 간식"},
+{g:"ramen",n:"이치란 총본점",jp:"一蘭 本社総本店",loc:"나카스",d:{dec31:A24,jan1:["risk","미확인"],jan2:A24},star:{jan1:"21:00부터 대기 따라 조정"},m:"공식 영업표는 24시간, 1/1 별도 영업시간은 미확인. 대기가 길면 하카타야 가와바타점으로 이동."},
+{g:"ramen",n:"하카타야 가와바타점",jp:"博多ラーメン はかたや 川端店",loc:"나카스카와바타",d:{dec31:A24,jan1:A24,jan2:A24},m:"평소 24시간 무휴. 싼 한 그릇"},
+{g:"motsu",n:"오오야마 데이토스점",jp:"博多もつ鍋おおやま 博多デイトス",loc:"하카타역 데이토스 지하 1층",d:{dec31:["ok","11–20",[[11,20]]],jan1:["ok","11–20",[[11,20]]],jan2:["ok","통상"]},m:"된장 국물. 2026년 10월 지하 1층으로 이전"},
+{g:"motsu",n:"오오야마 하카타 1번가점",jp:"博多もつ鍋おおやま 博多1番街",loc:"하카타역 지하 1번가",d:{dec31:["ok","11–20",[[11,20]]],jan1:["ok","통상"],jan2:["ok","통상"]},m:"데이토스점 대기 길 때"},
+{g:"motsu",n:"오오야마 KITTE 하카타점",jp:"博多もつ鍋おおやま KITTE博多",loc:"하카타역 KITTE 9층",d:{dec31:["ok","11–21",[[11,21]]],jan1:N,jan2:["ok","통상"]},m:"1/1 휴무"},
+{g:"motsu",n:"라쿠텐치 요도바시 하카타역점",jp:"元祖もつ鍋楽天地 ヨドバシ博多駅店",loc:"하카타역 동쪽 요도바시 1층",d:{dec31:["usu","~22",[[12,22]]],jan1:["usu","영업"],jan2:["usu","~24",[[12,24]]]},m:"간장 국물, 연중무휴. 작년 안내 기준"},
+{g:"motsu",n:"모쓰나베 잇케이 캐널시티",jp:"博多もつ鍋 一慶 キャナルシティ博多",loc:"캐널시티",d:{dec31:["unk","미확인"],jan1:["ok","11–22",[[11,22]]],jan2:["unk","미확인"]},m:"1/1 저녁 대안(캐널시티 공지)"},
+{g:"motsu",n:"모쓰나베 야마쇼",jp:"もつ鍋やましょう 博多本店",loc:"와타나베도리",d:{dec31:["ok","저녁(17~)",[[17,24]]],jan1:N,jan2:["ok","16시~",[[16,24]]]},m:"저녁 전용"},
+{g:"mizu",n:"토리덴 하카타 본점",jp:"博多水炊き とり田 博多本店",loc:"나카스카와바타역 2~3분",d:{dec31:["ok","11:30–23",[[11.5,23]]],jan1:["ok","11:30–23",[[11.5,23]]],jan2:["ok","11:30–23",[[11.5,23]]]},m:"10% 할증 · 120분제 · 예약 필수(TableCheck)"},
+{g:"mizu",n:"미즈타키 야마토(大和)",jp:"博多水炊き 大和 中洲",loc:"나카스카와바타역 위 게이츠 7층",d:{dec31:["ok","17–24",[[17,24]]],jan1:["ok","17–24",[[17,24]]],jan2:["ok","17–24",[[17,24]]]},m:"15% 할증. 미즈타키 후보"},
+{g:"mizu",n:"하나미도리 KITTE 하카타점",jp:"博多華味鳥 KITTE博多店",loc:"하카타역 KITTE 9층",d:{dec31:["ok","11–21",[[11,21]]],jan1:N,jan2:["ok","11–23",[[11,23]]]},m:"10% 할증"},
+{g:"mizu",n:"하나미도리 하카타역 앞점",jp:"博多華味鳥 博多駅前店",loc:"하카타역",d:{dec31:N,jan1:N,jan2:["ok","11:30–15 · 17–22",[[11.5,15],[17,22]]]},m:"10% 할증"},
+{g:"yaki",n:"토리쿠라 텐진 본점",jp:"博多とりくら 天神本店",loc:"텐진",d:{dec31:["ok","11:30–24",[[11.5,24]]],jan1:["ok","11:30–25",[[11.5,25]]],jan2:["ok","11:30–25",[[11.5,25]]]},star:{jan1:"18:00 저녁"},m:"1/1 18:00 토리쿠라 텐진 예약 권장 050-5448-5594"},
+{g:"yaki",n:"욧테바 텐진 니시도리점",jp:"酔っ手羽 天神西通り店",loc:"텐진",d:{dec31:O24,jan1:["ok","17시~",[[17,29]]],jan2:O24},m:"토리키조쿠 같은 싼 체인 이자카야. 닭날개·꼬치. 12/18~1/3 24시간(단 1/1은 17:00부터). 프리미엄 몰츠 198엔(시간 한정일 수 있음)"},
+{g:"yaki",n:"토리키조쿠 하카타 버스터미널점",jp:"鳥貴族 博多バスターミナル店",loc:"버스터미널 8층",d:{dec31:["no","임시 휴업"],jan1:["no","임시 휴업"],jan2:["ok","11–23",[[11,23]]]},m:"전 메뉴 균일가. 넷 예약 가능 · 12/31·1/1 휴무, 1/2는 낮술이라 일정에서 뺌"},
+{g:"yaki",n:"교자의 캇짱 텐진점",jp:"餃子のかっちゃん 天神店",loc:"텐진",d:{dec31:["usu","17–1",[[17,25]]],jan1:["usu","14–24",[[14,24]]],jan2:["usu","14–2",[[14,26]]]},m:"한입 교자. 평소 시간 기준"},
+{g:"okono",n:"ふきや 하카타점",jp:"お好み焼 ふきや 博多店 博多バスターミナル",loc:"버스터미널 8층",d:{dec31:N,jan1:N,jan2:["ok","11–20:30",[[11,20.5]]]},m:"후쿠오카식 노포. 현금만. 버스터미널 공지 12/30~1/1 휴무 · 1/2 점심 대안"},
+{g:"okono",n:"OKOMUSU Paris",jp:"OKOMUSU Paris キャナルシティ博多",loc:"캐널시티 지하 1층",d:{dec31:["ok","11–15 · 17:30–22:30",[[11,15],[17.5,22.5]]],jan1:["ok","11–15 · 17:30–22",[[11,15],[17.5,22]]],jan2:["ok","11–15 · 17:30–22",[[11,15],[17.5,22]]]},m:"12/31 저녁 대안 · 오사카식 · 그랜드빌 KUOHKA 지하 1층 · 12/31 17:30–22:30, LO 21:30 · TableCheck 예약"},
+{g:"okono",n:"덴코섹카 캐널시티점",jp:"お好み焼き 電光石火 キャナルシティ博多店",loc:"캐널시티 노스빌딩 지하 1층",d:{dec31:["ok","~21",[[11,21]]],jan1:["ok","11–23",[[11,23]]],jan2:["ok","11–23",[[11,23]]]},star:{dec31:"19:00 저녁"},m:"電光石火 · 히로시마식 · 노스빌딩 지하 1층 · 21시 폐점 · 092-409-3277"},
+{g:"okono",n:"돈돈테이 텐진 다이묘점",jp:"どんどん亭 天神大名店",loc:"텐진 다이묘",d:{dec31:["ok","11–24",[[11,24]]],jan1:N,jan2:["ok","11–24",[[11,24]]]},m:"오코노미야키 무한리필 체인. 공식: 연말연시 1/1만 휴무, 12/26~31 토일 요금. 12/31 저녁 마지막 대안"},
+{g:"okono",n:"가나가와 하카타 1번가점",jp:"居酒屋かな川 博多一番街店",loc:"하카타역 지하 1번가",d:{dec31:["usu","7–23",[[7,23]]],jan1:["usu","7–23",[[7,23]]],jan2:["usu","7–23",[[7,23]]]},m:"히로시마식. 평소 무휴 기준"},
+{g:"burger",n:"키와미야 하카타점",jp:"極味や 博多店 博多バスターミナル",loc:"버스터미널 1층",d:{dec31:["ok","11–18",[[11,18]]],jan1:N,jan2:["ok","11–22",[[11,22]]]},m:"후쿠오카에서 가장 유명한 햄버그. 철판에 직접 구워 먹음. 예약 불가·18석·대기 약 1시간. S 1,188엔~ + 세트 495엔. 1/2는 줄 보고 결정"},
+{g:"burger",n:"키와미야 하카타역 지하가점",jp:"極味や 博多駅地下街店",loc:"하카타역 지하가 C20",d:{dec31:["usu","작년 11–20",[[11,20]]],jan1:["usu","작년 휴무"],jan2:["usu","11–22",[[11,22]]]},m:"24석·예약 불가. 올해 공지 미확인"},
+{g:"burger",n:"ハンバーグ2910",jp:"ハンバーグ2910 KITTE博多",loc:"KITTE 9층",d:{dec31:["ok","~21 (LO 20)",[[11,21]]],jan1:N,jan2:["ok","11–23",[[11,23]]]},m:"예약 가능(구루나비, 무단 취소 1인 3,000엔). 햄버그를 확실히 먹으려면 1/2 11:00 예약. 점심 평균 1,800엔"},
+{g:"burger",n:"타와라야 데이토스점",jp:"陶板焼きハンバーグ 俵屋 博多デイトス",loc:"데이토스 지하 1층",d:{dec31:["ok","시설 11–20",[[11,20]]],jan1:["ok","시설 11–20",[[11,20]]],jan2:["ok","통상"]},m:"도판구이 햄버그 1,100엔~. 1/1도 시설 기준 영업(점포 확인). 조리 15~20분"},
+{g:"burger",n:"아카우시 다이닝 yoka-yoka",jp:"あか牛Dining yoka-yoka KITTE博多",loc:"KITTE 10층",d:{dec31:["ok","~21",[[11,21]]],jan1:N,jan2:["ok","11–23",[[11,23]]]},m:"아카우시 햄버그동 약 2,400엔. 예약 가능"},
+{g:"burger",n:"그릴 오미야",jp:"グリル大宮 アミュプラザ博多",loc:"아뮤플라자 9층",d:{dec31:["ok","11–16",[[11,16]]],jan1:N,jan2:["ok","통상"]},m:"양식당. 예약 가능. 2,000~3,000엔"},
+{"g":"sushi","n":"스시사카바 사시스 텐진점","jp":"すし酒場さしす 天神店","loc":"이마이즈미 · 今泉1-13-21 フィル・パーク福岡今泉 1F","d":{"dec31":["usu","미확인"],"jan1":["usu","미확인"],"jan2":["usu","미확인"]},"m":"평소 17–23, 수 휴무(목 휴무 표기도 있어 상충). 예약 불가 · 092-718-7605 · 약 2,700~3,000엔. 원빌 지하 1층 ワンビル店과 다른 매장.","url":"https://joujou.co.jp/shop/sashisu_tenjin/"},
+{"g":"okono","n":"히로시마 오코노미야키 톤톤톤","jp":"広島お好み焼き とんとんとん","loc":"다이묘 · 大名1-9-17","d":{"dec31":["usu","미확인"],"jan1":["usu","미확인"],"jan2":["usu","미확인"]},"m":"평소 매일 18:00~익일 01:00. 핫페퍼 또는 전화 예약 · 092-720-5333 · 약 2,000~3,500엔.","url":"https://www.hotpepper.jp/strJ001209312/"},
+{"g":"burger","n":"히키니쿠토코메(挽肉と米) 이마이즈미","jp":"挽肉と米 今泉","loc":"이마이즈미 · 今泉1-4-11","d":{"dec31":["usu","휴무 가능성 높음"],"jan1":["usu","휴무 가능성 높음"],"jan2":["usu","휴무 가능성 높음"]},"m":"12/30~1/2 휴무 가능성 높음(타베로그, 재확인 못 함). 평소 11–15·17–21, 수 휴무. 정식 1,800엔. 당일 09시 현장 기장 또는 TableCheck 사전 예약(1석 1,000엔).","url":"https://hikinikutocome.com/locations/imaizumi"},
+{"g":"motsu","n":"모쓰나베 도쿠나가야 총본점","jp":"博多もつ鍋 徳永屋 総本店","loc":"레이센마치 · 冷泉町6-29","d":{"dec31":["usu","미확인"],"jan1":["usu","미확인"],"jan2":["usu","미확인"]},"m":"1/1 저녁 후보. 평소 월·수~금 16–24, 토·일·공휴일 11:30–24, 화 휴무. 2명 예약 가능 · 092-292-5924. 조회 당시 12/31·1/1 요청 예약, 1/2 즉시 예약. 연휴 영업은 별도 확인.","url":"https://www.hotpepper.jp/strJ001265806/"},
+{"g":"katsu","n":"돈카츠 요시다","jp":"とんかつ よしだ","loc":"케고 · 警固2-18-13 2F","d":{"dec31":["usu","미확인"],"jan1":["usu","미확인"],"jan2":["usu","미확인"]},"m":"평소 11:30–14:30·18–20, 화·수 휴무. 원칙상 예약 불가 · 092-724-5511 · 약 2,000~2,999엔.","url":"https://tabelog.com/fukuoka/A4001/A400104/40068094/"},
+{"g":"snack","n":"아이엠도넛 텐진(후쿠오카)점","jp":"I'm donut? 天神","loc":"텐진 · 渡辺通5-24-30","d":{"dec31":["ok","17:00 폐점"],"jan1":["no","휴무"],"jan2":["ok","정상 영업"]},"m":"연말연시 공식 공지 기준.","url":"https://peaceput.com/news/2026-11-02-x8jj017ghs85/"},
+{"g":"snack","n":"아이엠도넛 하카타역 앞점","jp":"I'm donut? 博多駅前","loc":"하카타 · 博多駅前3-1-1 西日本シティビル 1F","d":{"dec31":["ok","17:00 폐점"],"jan1":["no","휴무"],"jan2":["ok","정상 영업"]},"m":"연말연시 공식 공지 기준.","url":"https://peaceput.com/news/2026-11-02-x8jj017ghs85/"},
+{"g":"snack","n":"요시노야 하카타 버스터미널점","jp":"吉野家 博多バスターミナル店","loc":"하카타 · 博多駅中央街2-1 1F","d":{"dec31":["ok","07–23",[[7,23]]],"jan1":["ok","07–23",[[7,23]]],"jan2":["ok","07–23",[[7,23]]]},"m":"버스터미널 연말연시 공지 기준.","url":"https://h-bt.jp/data/news/365/365_1_l.jpg"},
+{"g":"snack","n":"요시노야 후쿠오카 미나토마치점","jp":"吉野家 福岡港町店","loc":"미나토 · 港2-7-7","d":{"dec31":["usu","미확인"],"jan1":["usu","미확인"],"jan2":["usu","미확인"]},"m":"평소 24시간. 도진마치역에서 약 1km(검색 기준).","url":"https://stores.yoshinoya.com/yoshinoya/spot/detail?code=ysn_044899"},
+{"g":"snack","n":"마츠야 니시진점","jp":"松屋 西新店","loc":"니시진 · 西新5-1-2","d":{"dec31":["usu","미확인"],"jan1":["usu","미확인"],"jan2":["usu","미확인"]},"m":"평소 24시간. 도진마치역에서 직선 약 1.4km.","url":"https://bento.matsuyafoods.co.jp/matsuben-net/shop?keywords=%E6%9D%BE%E5%B1%8B%20%E8%A5%BF%E6%96%B0%E5%BA%97"},
+{g:"udon",n:"이나바 우동 1번가점",jp:"因幡うどん 博多1番街",loc:"하카타역 지하 1번가",d:{dec31:["usu","미확인"],jan1:["usu","미확인"],jan2:["ok","9–22",[[9,22]]]},m:"고보텐 우동·카시와메시. 1/2 점심 대안, 12시 전 가장 안전"},
+{g:"udon",n:"다이후쿠 우동 1번가점",jp:"大福うどん 博多1番街",loc:"하카타역 지하 1번가",d:{dec31:["usu","미확인"],jan1:["usu","미확인"],jan2:["ok","11–21:30",[[11,21.5]]]},m:"이나바 줄이 길 때 같은 층"},
+{g:"udon",n:"마키노우동 버스터미널점",jp:"牧のうどん 博多バスターミナル",loc:"버스터미널 지하 1층",d:{dec31:["usu","평소 10–23",[[10,23]]],jan1:["usu","미확인"],jan2:["ok","10–23",[[10,23]]]},m:"고보텐우동. 현금만"},
+{g:"katsu",n:"하마카츠 데이토스점",jp:"浜勝 博多デイトス店",loc:"하카타역 데이토스",d:{dec31:["ok","11–20",[[11,20]]],jan1:["ok","11–20",[[11,20]]],jan2:["ok","통상"]},m:"돈카츠. 건물 공지 기준"},
+{g:"katsu",n:"사보텐 캐널시티점",jp:"とんかつ新宿さぼてん キャナルシティ博多",loc:"캐널시티 지하 1층",d:{dec31:["ok","~21",[[11,21]]],jan1:["ok","11–21",[[11,21]]],jan2:["ok","11–21",[[11,21]]]},m:"돈카츠"},
+{g:"katsu",n:"사보텐 KITTE 하카타점",jp:"とんかつ新宿さぼてん KITTE博多",loc:"하카타역 KITTE",d:{dec31:["ok","영업"],jan1:N,jan2:["ok","영업"]},m:"KITTE 공지"},
+{g:"katsu",n:"나일카레",jp:"ナイルカレー 博多阪急",loc:"하카타 한큐",d:{dec31:["ok","~18",[[10,18]]],jan1:N,jan2:["ok","10–18",[[10,18]]]},m:"한큐 공지"},
+{g:"shop",n:"하카타 한큐 지하 식품관",jp:"博多阪急 デパ地下",loc:"하카타역",d:{dec31:["ok","9:30–18",[[9.5,18]]],jan1:N,jan2:["ok","10–18",[[10,18]]]},star:{jan2:"명란"},m:"1/2 첫 세일로 혼잡. 12/31 로피아 초밥이 다 팔렸을 때 대안"},
+{g:"shop",n:"데이토스 미야게몬 시장",jp:"みやげもん市場 博多デイトス",loc:"하카타역 데이토스 1층",d:{dec31:["usu","8–21",[[8,21]]],jan1:["usu","8–21",[[8,21]]],jan2:["usu","8–21",[[8,21]]]},m:"명란·기념품. 평소 연중무휴"},
+{g:"shop",n:"로피아 요도바시점",jp:"ロピア 博多ヨドバシ店",loc:"하카타역 동쪽 요도바시 4층",d:{dec31:["ok","9:30–19",[[9.5,19]]],jan1:N,jan2:N},star:{dec31:"초밥·장보기"},m:"12/31 16:20 초밥(밤 야식)·1/1 아침거리. 12/31 9:30–19:00·1/1~1/4 휴무(매장 공식 확인). 현금 준비"},
+{g:"shop",n:"돈키호테 나카스점",jp:"ドン・キホーテ 中洲店",loc:"나카스카와바타역 1분",d:{dec31:A24,jan1:A24,jan2:A24},star:{dec31:"21:00 쇼핑"},m:"나카스카와바타역 앞 24시간. 면세 환급용 여권 지참·영수증 보관. 줄이 길면 22:30 복귀 우선."},
+{g:"shop",n:"캐널시티 하카타 상점",jp:"キャナルシティ博多",loc:"캐널시티",d:{dec31:["ok","10–19",[[10,19]]],jan1:["ok","10–21",[[10,21]]],jan2:["ok","10–21",[[10,21]]]},m:"1/1 설날 행사·첫 세일. 레스토랑은 11–23"},
+{g:"etc",n:"골드짐 커머셜몰 하카타",jp:"ゴールドジム コマーシャルモール博多",loc:"도코지 (하카타역에서 버스·택시)",d:{dec31:N,jan1:["ok","12–18",[[12,18]]],jan2:["ok","12–18",[[12,18]]]},star:{jan1:"헬스"},m:"비회원 3,000엔, 여권 원본"},
+{g:"etc",n:"골드짐 하카타 리버레인",jp:"ゴールドジム 博多リバレイン",loc:"나카스카와바타역 바로 옆",d:{dec31:["ok","12–18",[[12,18]]],jan1:N,jan2:["ok","12–18",[[12,18]]]},m:"1/1 휴관 주의"},
+{g:"etc",n:"JOYFIT24 하카타역 미나미",jp:"JOYFIT24 博多駅南",loc:"하카타역 걸어서 11분",d:{dec31:["ok","24시간",[[0,29]]],jan1:["ok","24시간",[[0,29]]],jan2:["ok","24시간",[[0,29]]]},m:"연휴 시간권 60분 1,100엔. 앱 등록 필요"},
+{g:"etc",n:"THE LIVELY 카운트다운 파티",jp:"THE LIVELY 福岡博多",loc:"나카스카와바타역 1분",d:{dec31:["ok","20:00–0:30",[[20,24.5]]],jan1:["unk","—"],jan2:["unk","—"]},m:"우천 시 대안 · 무료·예약 없음, 음식·음료 별도"},
+{g:"etc",n:"구시다 신사",jp:"櫛田神社",loc:"나카스 · 캐널시티 옆",d:{dec31:["usu","24시간 참배",[[0,29]]],jan1:["usu","참배·혼잡",[[0,29]]],jan2:["usu","참배 가능"]},m:"연말연시 경내 24시간 개방(예년)"},
+{g:"etc",n:"게고 신사",jp:"警固神社",loc:"텐진역 3분",d:{dec31:["usu","12/31 미확인"],jan1:["usu","0–21",[[0,21]]],jan2:["usu","6–21",[[6,21]]]},m:"1/1·1/2는 작년 기준, 올해 미확인. 텐진 쪽 0시 참배 대안"},
+{g:"etc",n:"오호리 공원",jp:"大濠公園",loc:"숙소에서 걸어서",d:{dec31:["usu","야외",[[0,29]]],jan1:["usu","야외",[[0,29]]],jan2:["usu","야외",[[0,29]]]},star:{jan1:"07:23 첫 일출"},m:"06:35 숙소 출발 → 07:23 오호리 공원 첫 일출 → 08:00 숙소 복귀 후 취침"},
+{g:"etc",n:"후쿠오카 타워",jp:"福岡タワー",loc:"모모치",d:{dec31:["ok","익일 00:00~00:30 야외 점등",[[24,24.5]]],jan1:["ok","00:00~00:30 야외 점등",[[0,0.5]]],jan2:["usu","17~23 점등",[[17,23]]]},star:{jan1:"00:00 신년 점등"},m:"00:00~00:30 타워 앞 야외에서 관람. 불꽃·첫 일출·일장기 조명이 15분마다 반복됩니다. 00:30에 걸어서 숙소로 출발."}];
+
+/* ---------- 먹거리 필터 ---------- */
+const F={g:"all",day:"dec31",h:null,open:false};
+$('#gchips').innerHTML=[["all","전체"],...Object.entries(G)].map(([k,v])=>`<button data-g="${k}">${v}</button>`).join('');
+const hs=$('#fhour');for(let h=6;h<=27;h++)hs.insertAdjacentHTML('beforeend',`<option value="${h}">${h<24?h:'익일 '+(h-24)}시${h>=24?'':''}</option>`);
+const isOpen=(e,h)=>e[2]?e[2].some(([o,c])=>h>=o&&h<c):null;
+function status(e,h){if(e[0]==="no")return["closed","휴무"];if(h==null)return null;const o=isOpen(e,h);
+ if(o===null)return["maybe","시간 확인 필요"];if(!o)return["closed","영업 시간 아님"];return e[0]==="ok"?["open","영업 중"]:["maybe","영업 중일 듯(확인)"];}
+const mapU=q=>"https://www.google.com/maps/search/?api=1&query="+encodeURIComponent(q);
+function render(){
+ document.querySelectorAll('#gchips button').forEach(b=>b.setAttribute('aria-pressed',b.dataset.g===F.g));
+ $('#fday').value=F.day;$('#fhour').value=F.h==null?"":String(Math.floor(F.h));$('#fopen').checked=F.open;
+ let list=S.filter(s=>F.g==="all"||s.g===F.g).map(s=>({s,st:status(s.d[F.day],F.h)}));
+ if(F.open)list=list.filter(x=>x.st?x.st[0]!=="closed":x.s.d[F.day][0]!=="no");
+ list.sort((a,b)=>(!!b.s.star?.[F.day])-(!!a.s.star?.[F.day]));
+ const groups=F.g==="all"?Object.keys(G):[F.g];let html="";
+ for(const g of groups){const L=list.filter(x=>x.s.g===g);if(!L.length)continue;
+  if(F.g==="all")html+=`<div class="gh">${G[g]}</div>`;
+  html+=L.map(({s,st})=>{const pick=s.star?.[F.day],dim=s.d[F.day][0]==="no"||(st&&st[0]==="closed");
+   return `<div class="shop ${pick?'pick':''} ${dim?'dim':''}"><h3><a href="${mapU(s.jp)}" target="_blank" rel="noopener">${esc(s.n)}</a> ${Object.entries(s.star||{}).map(([d,v])=>`<span class="tag star">★ ${DAYS[d].split(' ')[0]} ${v}</span>`).join(' ')}</h3>
+   <div class="jp">${esc(s.jp)} · ${esc(s.loc)}</div>
+   ${st?`<div class="st ${st[0]}">${DAYS[F.day].split(' ')[0]}${F.h==null?'':' '+(F.h<24?Math.floor(F.h):'익일 '+(Math.floor(F.h)-24))+'시 기준'} · ${st[1]}</div>`:''}
+   <div class="days">${Object.keys(DAYS).map(d=>`<div><span class="mute">${DAYS[d].split(' ')[0]}</span><span class="tag ${s.d[d][0]}">${s.d[d][1]}</span></div>`).join('')}</div>
+   <div class="sm mute">${esc(s.m)} ${s.url?'<a target="_blank" rel="noopener" href="'+esc(s.url)+'">출처</a>':""}</div></div>`}).join('');}
+ $('#shops').innerHTML=html||`<div class="empty">조건에 맞는 곳이 없어요. 시간이나 장르를 바꿔 보세요.</div>`;}
+$('#gchips').onclick=e=>{const b=e.target.closest('button');if(b){F.g=b.dataset.g;render()}};
+$('#fday').onchange=e=>{F.day=e.target.value;render()};
+$('#fhour').onchange=e=>{F.h=e.target.value===""?null:+e.target.value;if(F.h!=null)F.open=true;render()};
+$('#fopen').onchange=e=>{F.open=e.target.checked;render()};
+$('#fnow').onclick=()=>{const n=jstNow(true);if(!n.key){alertMsg();return}F.day=n.key;F.h=n.h;F.open=true;render()};
+function alertMsg(){const b=$('#fnow');const t=b.textContent;b.textContent="여행 날짜가 아니에요 · 날짜와 시간을 직접 고르세요";setTimeout(()=>b.textContent=t,2600)}
+
+/* ---------- 변수 대처 ---------- */
+const PB=[
+["교통",[
+ ["05:05 공항버스가 만석이다",["05:30 다음 차에 탑승 · 새벽 약 60분 예상","수속 마감은 08:05. 지연되면 택시도 고려"]],
+["비행기가 늦게 도착했다",["텐진 체류를 줄이고 16:00 수령과 장보기를 우선"]],
+ ["12/31 밤 비가 온다",["비가 오면 돈키호테에서 바로 나카스 THE LIVELY 카운트다운으로 이동(20:00~00:30, 무료·예약 없음). 만석이면 숙소로 복귀.","귀가 전 지하철 운행 확인. 늦으면 GO·Uber 호출."]],
+ ["하카타역 코인로커가 꽉 찼다",["역 유인 짐 보관소 찾기(역 안내소에 手荷物預かり 물어보기)","짐 보관 예약 서비스(ecbo cloak 등)를 미리 잡아 두면 안전","1/2는 체크아웃 후 바로 역으로 가서 일찍 맡기기"]],
+ ["새해 막차를 놓쳤다",["GO·Uber로 택시 호출, 숙소 주소는 일본어로 보여 주기","걸어서 나카스 45~50분, 텐진 약 30분","니시테쓰 철야편은 다자이후 방향이라 도진마치로 안 감"]],
+ ["골드짐 가는 버스가 안 온다 (1/1)",["JR 하카타 → 다케시타역, 도보 약 15분","운동 시간을 줄이고 라라포트 점심은 유지"]],
+ ["1/2 공항 가는 길이 막힌다",["직행버스 대신 지하철 하카타 → 공항역(국내선) → 국제선 무료 연결버스","14:30 전후 국제선 도착이 목표, 쇼핑보다 이동 우선. 늦어지면 한큐 쇼핑을 줄이기"]],
+ ["돈키호테 면세품이 있다",["2026년 11월부터 환급 방식: 매장에선 세금 포함 결제","1/2 후쿠오카 공항 출국 때 세관에서 여권·물건 보여 주고 환급","부칠 물건은 부치기 전에 세관 확인"]],
+ ["명란젓을 샀다",["명란은 액체·젤 취급이라 기내 반입 불가 → 부치는 짐에","젤 보냉팩도 부치는 짐에, 지퍼백 두 겹","운임에 위탁 15kg 포함(가는 편 제주항공·오는 편 트리니티항공 TW206)"]],
+ ["1/2 귀국 후 공항버스를 놓쳤다",["다음 6705A까지 30분 넘게 남았으면 공항철도 일반열차 → 홍대입구 → 2호선 강변역(갈아타기 1번, 약 1시간 45분, 홍대입구까지 카드 4,650원, 2호선 강변까지 공식 미확인)","막차 23:15까지는 버스가 있음"]]]],
+["식당",[
+ ["12/31 신신 줄이 길거나 12:45까지 착석 불가",["핫콘(博魂, 지하상가 C21) → 잇코샤(데이토스 2층, 영업 미확인)","텐진 체류를 줄여 15:40까지 하카타역에 복귀하세요"]],
+ ["덴코섹카 휴무·만석·긴 대기 (12/31 저녁)",["대안은 같은 캐널시티 OKOMUSU Paris(오사카식, 17:30–22:30, LO 21:30, TableCheck 예약)","오코노미야키 무한리필 돈돈테이 텐진 다이묘점(1/1만 휴무)","야키토리로 바꾸려면 토리쿠라 텐진 본점(12/31 ~24시)","12/31 캐널시티 레스토랑은 21시 폐점이니 19시 전 도착"]],
+ ["로피아 초밥이 다 팔렸다 (12/31)",["하카타 한큐 지하(~18시) 초밥·도시락","밤엔 편의점, 1/1 아침도 편의점"]],
+ ["라라포트 돈카츠·가게가 닫았다 (1/1 점심)",["라라포트 푸드코트(1/1 11–20)","하카타역으로 돌아가 데이토스 B1 하마카츠(11–20)"]],
+["토리쿠라 만석",["토리쿠라 만석이면 욧테바 텐진 니시도리점(1/1 17시부터) 또는 교자의 캇짱 텐진점(14시부터)."]],
+ ["1/2 라멘을 고른 경우 줄이 길다",["줄이 길면 ① 핫콘(지하상가 C21, 1/2 10–21) ② 나가하마 넘버원(데이토스 2층) ③ 간소 하카타 다루마(데이토스 2층, 12/18 재개업 예정이라 영업 확인)","11:45까지 먹고 쇼핑으로 넘어가기"]],
+["햄버그가 먹고 싶다",["1/2 키와미야는 대기 확인. 11:45까지 식사 마치기"]],
+["돈키호테 계산 줄이 길다",["12/31 22:30 숙소 복귀 우선"]],
+ ["1/2 한큐가 너무 붐빈다",["데이토스 1층 미야게몬 시장(명란·기념품)","13:15에 쇼핑을 끝내고 승차장으로"]],
+ ["일정이 밀려서 끼니를 놓쳤다",["위 ‘먹거리’에서 날짜·시간을 고르고 ‘문 연 곳만’ 켜기","심야: 이치란 총본점(1/1 미확인)·하카타야(평시 24시간), 욧테바(24시간)"]]]],
+["헬스",[
+["텐진에서 쇼핑이 길어진다",["15:40 하카타역 복귀와 16:00 수령을 우선"]],
+ ["골드짐에서 비회원 접수를 안 받는다",["JOYFIT24 하카타역 미나미(24시간, 연휴 시간권 60분 1,100엔, 앱 등록)","그것도 안 되면 헬스는 빼고 오호리 공원 달리기(호수 한 바퀴 2km)"]],
+ ["실내화·운동복을 안 가져왔다",["골드짐 대여가 되는지 접수에서 묻기(유료)","안 되면 하카타역 근처에서 사야 함 → 1/1은 쉬는 가게가 많으니 출발 전에 챙기기"]],
+ ["문신 때문에 입장을 거절당했다",["헬스: 래시가드·토시로 가리면 되는지 묻기"]]]],
+["행사·날씨·몸",[
+ ["일출이 안 보인다",["무리하지 말고 숙소 복귀 후 취침. 12:00 출발 유지."]],
+["이치란 줄이 길다",["23:00에도 줄이 길면 하카타야 가와바타점 또는 생략. 23:50까지 지하철 탑승"]],
+ ["비가 온다",["오호리 공원 산책 생략","1/1 돌아다니기는 캐널시티·하카타역(데이토스·아뮤플라자) 실내 위주","우산은 편의점에서"]],
+ ["너무 피곤하다",["타워 점등 관람을 짧게 하고 숙소로 복귀","1/1 캐널시티 생략"]],
+ ["여권·지갑을 잃어버렸다 / 아프다",["경찰 110, 구급 119","여권 분실: 주후쿠오카 대한민국 총영사관 092-771-0461","카드는 한국 카드사 앱에서 바로 정지"]]]]];
+function pb(q){q=(q||"").trim().toLowerCase();let html="";
+ for(const [cat,items] of PB){const L=items.filter(([t,a])=>!q||(t+a.join(' ')).toLowerCase().includes(q));if(!L.length)continue;
+  html+=`<div class="pcat">${cat}</div>`+L.map(([t,a])=>`<details${q?' open':''}><summary>${esc(t)}</summary><div class="ans"><ol>${a.map(x=>`<li>${esc(x)}</li>`).join('')}</ol></div></details>`).join('');}
+ $('#pbs').innerHTML=html||`<div class="empty">맞는 항목이 없어요. ‘먹거리’에서 문 연 곳을 찾아보세요.</div>`;}
+$('#pq').oninput=e=>pb(e.target.value);
+
+/* ---------- 체크리스트 ---------- */
+const CK=[
+["준비","12/31 비·바람 확인, 방한 준비 · 타워 야외 점등과 오호리 공원 첫 일출 · 06:35 출발 알람"],
+["예약","12/31 덴코섹카 전화 확인 092-409-3277 (21시 폐점 여부·마지막 주문·예약 가능 여부)"],
+["예약","토리덴 1/1 예약을 했다면 지금 취소 (24시간 이내 취소는 100% 청구)"],
+["점심","1/2 11:00 점심 미정. 후보는 신신 · 핫콘 · 자이톤 · 다루마 · 이나바 우동 · 후키야 · 토리키조쿠 · 키와미야. 11:45까지 식사 마치기."],
+["예약","1/1 18:00 토리쿠라 텐진 예약 권장 050-5448-5594"],
+["전화","골드짐 커머셜몰 비회원 접수 마감·대여·카드·문신(15cm) 092-477-7979"],
+["교통","12/31 강변역(동서울터미널·강변역 정류장) 공항버스 6705A 05:05 탑승(만석이면 05:30) · T1까지 새벽 약 60분 · 좌석 선착순, 버스에서 카드 결제 가능, 성인 18,000원 · 5시 전엔 지하철이 없어 정류장까지 도보나 택시"],
+["전날","제주항공 모바일 체크인 (수속 마감 08:05)"],
+["준비","Visit Japan Web에 숙소 주소 입력"],
+["준비","GO·Uber 택시 앱 설치·카드 등록, 숙소 주소 일본어로 저장"],
+["준비","엔화 현금 (신사·장보기·헬스·식권기)"],
+["준비","교통카드(강변역 출발 6705A 탑승) · 로밍/eSIM"],
+["헬스","여권 원본 · 실내 운동화 · 운동복 · 수건 2장 · 물병 · 작은 세면도구 · 현금 4,000~5,000엔"],
+["야식","이치란 대기 확인 · 23:50까지 지하철 탑승"],
+["준비","호스트에게 15시 전 짐 보관 가능 여부 묻기"],
+["귀국","6705A 성인 18,000원. 확인된 할인 없음. 공항 출발 시 종이 승차권을 미리 준비하고 QR은 매표소에서 교환. 현금·교통카드로 직접 탑승 불가."],
+["귀국","귀국편 TW206 수속 마감 확인 · 보조배터리는 1/1부터 100Wh 초과 반입을 막는 항공사 있음(용량 표시 확인) · 명란은 부치는 짐(위탁 15kg 포함)"],
+["준비","로피아 요도바시점 12/31 19시 폐점(공식)·현금 준비 092-432-0298"],
+["준비","돈키호테 면세: 환급 방식 → 여권 지참, 영수증 보관, 1/2 공항 세관에서 환급"],
+["항공","항공편·수하물: 가는 편 제주항공 7C1483 ICN T1 09:05 → FUK 10:30, 오는 편 트리니티항공(옛 티웨이) TW206 FUK 17:20 → ICN T1 18:50 · 두 구간 위탁 15kg + 기내 1개(합산 10kg) 포함(예약 화면 기준, e티켓에서 재확인) · 제주항공 수속 마감 08:05, 모바일 체크인 12/30 09:05부터"],
+["날씨","날씨(12/22 예보): 12/31 낮 9~10℃·밤 4~7℃, 1/1~1/2 낮 약 11℃·밤 약 5℃, 비 30~40% → 두꺼운 겉옷, 접이식 우산 · 출발 2~3일 전 재확인"],
+["준비","준비물: eSIM 1인 1개 12/30까지 설치 · 엔화 현금 1인 1~2만 엔 정도 12/29까지 환전(일본 은행 창구 12/31~1/3 휴무, 세븐일레븐 ATM 사용 가능) · 두 사람 여권 만료일 확인 · Visit Japan Web에 숙소영문 주소로 등록 후 QR 저장 · 일본용 돼지코 어댑터 · 보조배터리는 기내"],
+["점심","12/31 점심 신신 데이토스점 · 줄이 길면 핫콘 → 잇코샤 위치 확인"],
+["교통","1/2 하카타역 → 국제선 버스 시간 확인 (13:40 출발, 14:30 전후 도착 목표)"],["야식","1/1 라라포트 가게 영업 확인, 버스 40·44·45번 연말 시간표 확인"]];
+const KEY="fukuoka2627-check";let done={};try{done=JSON.parse(localStorage.getItem(KEY))||{}}catch(e){}
+if(!done.meals12){CK.forEach((c,i)=>{if(c[1].startsWith("12/31 19:00 OKOMUSU")||c[1].startsWith("12/31 점심 신신"))delete done[i]});done.meals12=true}
+if(!done.denko){CK.forEach((c,i)=>{if(c[1].startsWith("12/31 덴코섹카"))delete done[i]});done.denko=true}
+if(!done.d17){CK.forEach((c,i)=>{if(/토리덴|잇코샤|라라포트|골드짐/.test(c[1]))delete done[i]});done.d17=true}
+if(!done.tower13){delete done[1];done.tower13=true}
+if(!done.dec28){for(const i of [4,5,14,16])delete done[i];done.dec28=true}
+function ck(){$('#chk').innerHTML=CK.map((c,i)=>`<li class="${done[i]?'done':''}"><input type="checkbox" id="c${i}" ${done[i]?'checked':''}><label for="c${i}"><span><span class="when">${c[0]}</span>${esc(c[1])}</span></label></li>`).join('');}
+$('#chk').onchange=e=>{const i=e.target.id.slice(1);done[i]=e.target.checked;try{localStorage.setItem(KEY,JSON.stringify(done))}catch(_){}ck()};
+
+/* ---------- 지금 위치 표시 ---------- */
+function markNow(){const n=jstNow();document.querySelectorAll('.tl li.now').forEach(l=>l.classList.remove('now'));
+ const bar=$('#nowbar');if(!n.key){bar.style.display='none';return null}
+ const s=TL[n.key].s;let idx=-1;s.forEach((x,i)=>{if(x.h<=n.h)idx=i});
+ if(idx<0)idx=0;const li=document.querySelector(`#${n.key} .tl li[data-i="${idx}"]`);li&&li.classList.add('now');
+ const nx=s[idx+1];bar.style.display='block';
+ bar.innerHTML=`지금(${DAYS[n.key]}): ${esc(s[idx][1])}${nx?` · 다음 ${nx[0]} ${esc(nx[1])}`:''} <a href="#${n.key}">일정 보기</a>`;return n;}
+
+/* ---------- 메뉴 강조 ---------- */
+const links=[...document.querySelectorAll('#nav a')];
+const io=new IntersectionObserver(es=>es.forEach(e=>{if(e.isIntersecting){links.forEach(a=>a.classList.toggle('on',a.getAttribute('href')==='#'+e.target.id))}}),{rootMargin:"-45% 0px -50% 0px"});
+document.querySelectorAll('main section').forEach(s=>io.observe(s));
+
+/* ---------- 시작 ---------- */
+const n=markNow();setInterval(markNow,60000);
+line(n?n.key:"dec31");F.day=n?n.key:"dec31";render();pb("");ck();
+})();
+</script>
+</body></html>
